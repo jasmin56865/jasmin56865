@@ -12,4 +12,5 @@ I am Jasmin, 🎓 Electronic Information Engineering student @ ShanghaiTech Univ
 keep thinking, keep learning, keep creating, and keep waiting (for u
 
 
-<img width="188" height="268" alt="image" src="https://github.com/user-attachments/assets/484783da-baa5-49fd-bcb6-52e6fe356dd5" />
+<img width="565" height="353" alt="image" src="https://github.com/user-attachments/assets/7eb835f5-1b98-4dc9-89b4-a0bc7d8295e6" />
+
