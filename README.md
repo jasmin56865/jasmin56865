@@ -21,3 +21,11 @@ I am Jasmin, 🎓 Electronic Information Engineering student @ ShanghaiTech Univ
   <img src="./love-u.svg" width="100%">
 </p>
 </table>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&size=46&color=9966CC&center=true&vCenter=true&multiline=true&repeat=false&duration=3000&width=780&height=150&lines=The+past+is+beyond+recall%2C;yet+the+future+is+mine+to+shape." />
+</p>
+
+<p align="center">
+  <sub>悟已往之不谏，知来者之可追。</sub>
+</p>
