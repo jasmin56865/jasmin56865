@@ -20,6 +20,4 @@ I am Jasmin, 🎓 Electronic Information Engineering student @ ShanghaiTech Univ
 <p align="center">
   <img src="./love-u.svg" width="100%">
 </p>
-
-<img src="https://raw.githubusercontent.com/jasmin56865/jasmin56865/city-views-live/cities.webp" width="100%">
 </table>
