@@ -21,6 +21,12 @@ I am Jasmin, 🎓 Electronic Information Engineering student @ ShanghaiTech Univ
   <img src="./love-u.svg" width="100%">
 </p>
 
+<h3 align="center">🎮 Recently Played Games</h3>
+
+<p align="center">
+  <img src="https://steam-widget.com/widget/img?id=76561199836731858&gameList=TOP_GAMES_RECENT&gameListSize=10&gameList=RECENT_GAMES&playingRightNow=true&gameListSize=5&style=MIDNIGHT&playingRightNow=false&width=800" width="80%" alt="Steam Recently Played Games">
+</p>
+
 <img src="https://raw.githubusercontent.com/jasmin56865/jasmin56865/city-views-live/cities.webp" width="100%">
 
 <h3 align="center">🌍 Weather Around the World</h3>
