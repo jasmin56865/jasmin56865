@@ -17,7 +17,41 @@ I am Jasmin, 🎓 Electronic Information Engineering student @ ShanghaiTech Univ
 
 <img width="780" height="470" alt="image" src="https://github.com/user-attachments/assets/7eb835f5-1b98-4dc9-89b4-a0bc7d8295e6" />
 
-I am Jasmin, 🎓 Electronic Information Engineering student @ ShanghaiTech University
 <p align="center">
   <img src="./love-u.svg" width="100%">
 </p>
+
+<h3 align="center">🌍 Weather Around the World</h3>
+
+<table align="center">
+  <tr>
+    <th>🇨🇳 Shanghai</th>
+    <th>🇨🇳 Xi'an</th>
+    <th>🇭🇰 Hong Kong</th>
+  </tr>
+  <tr>
+    <td><img src="https://wttr.in/Shanghai_0mQp.png" width="260"></td>
+     <td><img src="https://wttr.in/Xian_0mQp.png" width="260"></td>
+    <td><img src="https://wttr.in/Hong+Kong_0mQp.png" width="260"></td>
+  </tr>
+  <tr>
+    <th>🇯🇵 Tokyo</th>
+    <th>🇫🇷 Paris</th>
+    <th>🇬🇧 London</th>
+  </tr>
+  <tr>
+    <td><img src="https://wttr.in/Tokyo_0mQp.png" width="260"></td>
+    <td><img src="https://wttr.in/Paris_0mQp.png" width="260"></td>
+    <td><img src="https://wttr.in/London_0mQp.png" width="260"></td>
+  </tr>
+  <tr>
+    <th>🇫🇷 Strasbourg</th>
+    <th>🇩🇿 Algiers</th>
+    <th>🇺🇸 Los Angeles</th>
+  </tr>
+  <tr>
+    <td><img src="https://wttr.in/Strasbourg_0mQp.png" width="260"></td>
+    <td><img src="https://wttr.in/Algiers_0mQp.png" width="260"></td>
+    <td><img src="https://wttr.in/Los+Angeles_0mQp.png" width="260"></td>
+  </tr>
+</table>
