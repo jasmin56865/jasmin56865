@@ -21,6 +21,9 @@ I am Jasmin, 🎓 Electronic Information Engineering student @ ShanghaiTech Univ
   <img src="./love-u.svg" width="100%">
 </p>
 
+
+    ![City Views](https://raw.githubusercontent.com/jasmin56865/jasmin56865/city-views-live/cities.webp)
+
 <h3 align="center">🌍 Weather Around the World</h3>
 
 <table align="center">
