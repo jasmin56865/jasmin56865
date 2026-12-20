@@ -13,3 +13,9 @@ keep thinking, keep learning, keep creating, and keep waiting (for u
 
 
 <img width="780" height="470" alt="image" src="https://github.com/user-attachments/assets/7eb835f5-1b98-4dc9-89b4-a0bc7d8295e6" />
+
+<p align="center">
+  <img src="./love-you.svg" width="100%">
+  <br>
+  <img src="./heartbeat.svg" width="100%">
+</p>
