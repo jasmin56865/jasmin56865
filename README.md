@@ -12,7 +12,8 @@ I am Jasmin, 🎓 Electronic Information Engineering student @ ShanghaiTech Univ
 
 🛠 Altium Designer | MATLAB | Simulink | STM32
 
-keep thinking, keep learning, keep creating, and keep waiting (for u
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fuzzy+Bubbles&size=27&pause=1000&color=895FF7&background=FFFB5900&width=435&lines=keep+thinking%2C+keep+learning)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fuzzy+Bubbles&size=27&pause=1000&color=895FF7&background=FFFB5900&width=435&lines=keep+creating%2C+keep+doing)](https://git.io/typing-svg)
 
 <img width="780" height="470" alt="image" src="https://github.com/user-attachments/assets/7eb835f5-1b98-4dc9-89b4-a0bc7d8295e6" />
 
